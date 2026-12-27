@@ -1,43 +1,43 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edamam Recipe</title>
-  <link rel="stylesheet" href="assets/css/animate.css">
-  <link rel="stylesheet" href="assets/css/edamam.css">
-  <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+  <meta name="description" content="A recipe search page, first built as a General Assembly project.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <script type="module" src="/src/main.js"></script>
 </head>
 
-<body> 
+<body>
   <header id="header" class="header header--full-screen">
     <h1 class="header__logo">Edamam</h1>
     <section class="section section--search">
-      <form class="search">
-        <input id="searchInput" class="search__input" placeholder="Enter recipe search">
-        <button id="searchButton" class="search__button">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
-            <title>Search</title>
+      <form id="searchForm" class="search" role="search">
+        <input id="searchInput" class="search__input" type="search" aria-label="Recipe search" placeholder="Enter recipe search">
+        <button class="search__button" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
         </button>
       </form>
     </section>
   </header>
-  <main class="main">
-    <section id="apiResults" class="section section--infinite-load">
-      <div id="edamam-results" class="edamam-results"></div>
-      <div id="edamam" class="edamam">
-        <!-- RESULTS GO HERE -->
-      </div>
+  <main id="main" class="main" hidden>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section class="section section--infinite-load">
+      <div id="edamam-results" class="edamam-results" role="status"></div>
+      <div id="edamam" class="edamam"></div>
     </section>
-    <section id="loadMore" class="section section--load-more">
-      <button id="loadMoreButton" class="load-more">
-        Load More
-      </button>
+    <section class="section section--load-more">
+      <button id="loadMoreButton" class="load-more" type="button">Load More</button>
     </section>
   </main>
-  <script src="assets/js/main.js"></script>
+  <dialog id="recipe" class="recipe" aria-labelledby="recipeTitle"></dialog>
 </body>
- 
+
 </html>
