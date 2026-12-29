@@ -107,8 +107,8 @@ function showNotice(result) {
   notice.hidden = result.source !== 'sample'
   if (notice.hidden) return
   notice.textContent = result.failed
-    ? 'Sample data: the live recipe service is not answering, so these are sample recipes.'
-    : 'Sample data: these are made-up sample recipes, not results from Edamam.'
+    ? 'Sample recipes.'
+    : 'Sample recipes.'
 }
 
 function show(result, isNewSearch) {
