@@ -49,6 +49,13 @@
       width: 100%;
     }
   }
+  &__beta {
+    font-family: sans-serif;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    margin-left: .1rem;
+    vertical-align: super;
+  }
   &--full-screen {
     height: 100vh; 
     min-height: 100vh; 
