@@ -15,10 +15,10 @@ Pushing to `master` runs `.github/workflows/deploy.yml`, which tests, builds and
 https://mikalmorello.github.io/GeneralAssem-Edama-Feeds/. The repo's Pages source must be set to **GitHub Actions**.
 
 ## Sample or live data
-One build setting chooses: `VITE_RECIPES_API_URL`.
+One switch chooses: `LIVE_DATA_URL` in `public/data-mode.js`.
 
-- **Not set (now):** the 21 recipes in `src/sample-recipes.js`. The Beta tag is the only label.
-- **Set:** recipes come from that address. If it fails or takes over 8 seconds, the page switches to the samples and says so.
+- **Empty (now):** the 21 recipes in `src/sample-recipes.js`, with the Beta tag and a "Beta mode: mock data" banner.
+- **An address:** recipes come from there, and the Beta tag and banner go away. If it fails or takes over 8 seconds, the page switches to the samples and says so.
 
 ### What live data would take
 Checked December 2026.

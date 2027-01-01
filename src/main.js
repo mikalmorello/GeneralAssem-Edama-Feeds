@@ -1,7 +1,7 @@
 import './styles/main.scss'
 import { createSearch } from './recipes.js'
 
-const search = createSearch(import.meta.env.VITE_RECIPES_API_URL)
+const search = createSearch(window.LIVE_DATA_URL)
 
 const byId = (id) => document.getElementById(id)
 const header = byId('header')

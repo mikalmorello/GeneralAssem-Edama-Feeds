@@ -55,6 +55,9 @@
     letter-spacing: .08em;
     margin-left: .1rem;
     vertical-align: super;
+    html[data-mode="live"] & {
+      display: none;
+    }
   }
   &--full-screen {
     height: 100vh; 
