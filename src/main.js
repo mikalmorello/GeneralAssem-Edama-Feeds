@@ -50,7 +50,7 @@ function openRecipe(recipe) {
   close.addEventListener('click', () => recipeWindow.close())
   recipeWindow.replaceChildren(
     title,
-    element('p', '', `Sample recipe. Serves ${recipe.yield}. ${calories(recipe)}.`),
+    element('p', '', `Serves ${recipe.yield}. ${calories(recipe)}.`),
     element('h3', '', 'Ingredients'),
     list('ul', recipe.ingredientLines),
     element('h3', '', 'Method'),
@@ -104,11 +104,10 @@ function card(recipe) {
 }
 
 function showNotice(result) {
-  notice.hidden = result.source !== 'sample'
-  if (notice.hidden) return
-  notice.textContent = result.failed
-    ? 'Sample recipes.'
-    : 'Sample recipes.'
+  // Only when live recipes were asked for and failed
+  if (result.failed) notice.textContent = 'Sample recipes.'
+  if (result.failed) notice.hidden = false
+  else if (result.source !== 'sample') notice.hidden = true
 }
 
 function show(result, isNewSearch) {
