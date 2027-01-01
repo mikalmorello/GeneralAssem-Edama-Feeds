@@ -17,7 +17,7 @@ https://mikalmorello.github.io/GeneralAssem-Edama-Feeds/. The repo's Pages sourc
 ## Sample or live data
 One build setting chooses: `VITE_RECIPES_API_URL`.
 
-- **Not set (now):** the 21 recipes in `src/sample-recipes.js`, with a "Sample data" notice on the page.
+- **Not set (now):** the 21 recipes in `src/sample-recipes.js`. The Beta tag is the only label.
 - **Set:** recipes come from that address. If it fails or takes over 8 seconds, the page switches to the samples and says so.
 
 ### What live data would take
